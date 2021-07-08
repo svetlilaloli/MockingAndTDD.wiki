@@ -44,6 +44,6 @@ Create HeroTests class and test gaining XP functionality by faking Weapon and Ta
 ### Mocking
 
 Include Moq in the project dependencies, then:
-- Mock fakes from previous problem Hints
-
+- Mock fakes from the previous problem 
+#### Hints
 Go to HeroTests and refactor the code, making use of Moq
