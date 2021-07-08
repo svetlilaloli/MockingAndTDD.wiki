@@ -2,6 +2,7 @@
 
 ## Part I: Test-Driven Development
 1. INStock
+
 Description
 Peter has been struggling lately. He is a major shareholder at one of the largest product manufacturers in the world. As such he is always looking for new ways to improve his game and stay on the top. He has hired you to create a product tracking system for him. He has a lot of products in stock so you have to make the system really fast.
 - Add(Product) 
@@ -30,6 +31,7 @@ Peter has been struggling lately. He is a major shareholder at one of the larges
 Duplicates of the product class are allowed. That means that the price and quantity of multiple objects might be the same (It is acceptable for the quantity to be 0). 
 ## Part II: Dependencies and Mocking
 1. Fake Axe and Dummy
+
 Test if hero gains XP when a target dies
 To do this, you need to: 
 - Make Hero class testable (use Dependency Injection)
@@ -43,6 +45,7 @@ Create IWeapon and ITarget interface. Modify implementation methods to make use 
 Use Dependency Injection for Hero class
 Create HeroTests class and test gaining XP functionality by faking Weapon and Target classes
 2. Mocking
+
 Include Moq in the project dependencies, then:
 - Mock fakes from previous problem Hints
 
