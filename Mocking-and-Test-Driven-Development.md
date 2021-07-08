@@ -28,8 +28,7 @@ Peter has been struggling lately. He is a major shareholder at one of the larges
 
 Duplicates of the product class are allowed. That means that the price and quantity of multiple objects might be the same (It is acceptable for the quantity to be 0). 
 ## Part II: Dependencies and Mocking
-1. Fake Axe and Dummy
-
+### Fake Axe and Dummy
 Test if hero gains XP when a target dies
 To do this, you need to: 
 - Make Hero class testable (use Dependency Injection)
@@ -38,11 +37,11 @@ To do this, you need to:
     - Interface Target
 
 Create fake Weapon and fake Dummy for the test
-### Hints
+#### Hints
 Create IWeapon and ITarget interface. Modify implementation methods to make use of interfaces. Modify both Axe and Dummy classes.
 Use Dependency Injection for Hero class
 Create HeroTests class and test gaining XP functionality by faking Weapon and Target classes
-2. Mocking
+### Mocking
 
 Include Moq in the project dependencies, then:
 - Mock fakes from previous problem Hints
